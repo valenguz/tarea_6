@@ -1,0 +1,14 @@
+<div class="demo-simple">
+  <h1>Demostración del ciclo de vida</h1>
+  
+  <app-ciclo-vida [mensaje]="mensaje"></app-ciclo-vida>
+  
+  <div class="botones">
+    <button (click)="cambiarMensaje()">Cambiar Mensaje</button>
+    <button (click)="mostrar = !mostrar">
+      {{ mostrar ? 'Quitar Componente' : 'Mostrar Componente' }}
+    </button>
+  </div>
+
+  <app-ciclo-vida *ngIf="mostrar" [mensaje]="mensaje"></app-ciclo-vida>
+</div>
